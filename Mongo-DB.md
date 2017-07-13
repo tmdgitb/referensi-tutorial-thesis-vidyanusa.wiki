@@ -1,5 +1,6 @@
 # Intro
 Halaman ini menjelaskan bagaimana memasang MongoDB di lokal komputer. Langkah-langkah terurut dari atas hingga bawah.
+**Mongo DB berperan sebagai database yang berisi collection(tabel jika di MySQL)**.
 
 ## Instalasi
 1. Pasang Mongo DB sesuai dengan OS, dengan unduh di [sini](https://www.mongodb.com/download-center#community)
