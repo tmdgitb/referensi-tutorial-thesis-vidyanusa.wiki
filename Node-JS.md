@@ -6,3 +6,6 @@ Pilih sesuai OS yang digunakan dapat di unduh di [sini](https://nodejs.org/en/do
 
 ## Cek versi
 Ketikan `node -v` di command prompt untuk cek versi yang terpasang.
+
+## Bahan referensi belajar lainnya yang digunakan dalam Vidyanusa
+[Tutorials Point](https://www.tutorialspoint.com/nodejs/nodejs_tutorial.pdf)
