@@ -15,5 +15,6 @@ Pemasangan selanjutnya adalah Angular JS. Hanya menyimpan kode dibawah ini di da
 ## Bahan Referensi Belajar lainnya yang digunakan dalam Vidyanusa
 1. https://expressjs.com/en/guide/routing.html
 2. https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment
+3. http://mongoosejs.com/
 
 
