@@ -25,3 +25,6 @@ Referensi di [sini](https://docs.mongodb.com/manual/tutorial/enable-authenticati
 
 ## Pasang Software GUI untuk Mongo
 Menggunakan Studio 3T dengan non commercial version ada di [sini](https://studio3t.com/download/)
+
+## Referensi belajar lainnya yang digunakan dalam Vidyanusa
+[Tutorial Official Mongo DB](https://docs.mongodb.com/tutorials/install-mongodb-on-windows/)
