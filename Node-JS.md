@@ -7,7 +7,7 @@ Pilih sesuai OS yang digunakan dapat di unduh di [sini](https://nodejs.org/en/do
 ## Cek versi
 Ketikan `node -v` di command prompt untuk cek versi yang terpasang.
 
-## Koneksi menggunakan proxy ITB
+## NPM install Apabila menggunakan proxy ITB ketika
 Memasang
 
 `npm config set https-proxy http://userproxy:passproxy@cache.itb.ac.id:8080`
