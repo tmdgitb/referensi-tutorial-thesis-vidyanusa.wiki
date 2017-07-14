@@ -7,5 +7,18 @@ Pilih sesuai OS yang digunakan dapat di unduh di [sini](https://nodejs.org/en/do
 ## Cek versi
 Ketikan `node -v` di command prompt untuk cek versi yang terpasang.
 
+## Koneksi menggunakan proxy ITB
+Memasang
+
+`npm config set https-proxy http://userproxy:passproxy@cache.itb.ac.id:8080`
+
+`npm config set proxy http://userproxy:passproxy@cache.itb.ac.id:8080`
+
+Mereset
+
+`npm config rm proxy`
+
+`npm config rm https-proxy`
+
 ## Bahan referensi belajar lainnya yang digunakan dalam Vidyanusa
 [Tutorials Point](https://www.tutorialspoint.com/nodejs/nodejs_tutorial.pdf)
