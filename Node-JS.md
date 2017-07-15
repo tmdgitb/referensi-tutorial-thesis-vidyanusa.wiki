@@ -20,5 +20,14 @@ Mereset
 
 `npm config rm https-proxy`
 
+`unset HTTP_PROXY`
+
+`unset HTTPS_PROXY`
+
+`unset http_proxy`
+
+`unset https_proxy`
+
+
 ## Bahan referensi belajar lainnya yang digunakan dalam Vidyanusa
 [Tutorials Point](https://www.tutorialspoint.com/nodejs/nodejs_tutorial.pdf)
