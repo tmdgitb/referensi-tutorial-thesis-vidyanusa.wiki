@@ -24,6 +24,9 @@ Pemasangan selanjutnya adalah Angular JS. Hanya menyimpan kode dibawah ini di da
 9. [MEAN Frontend] Mengubah dokumen via html pug: Lagi proses pembuatan
 10. [MEAN Frontend] Menghapus dokumen via html pug: Lagi proses pembuatan
 
+## Repository lampiran untuk Front End
+[https://github.com/tmdgitb/tutorial-thesis-vidyanusa-mean-front-end.git](https://github.com/tmdgitb/tutorial-thesis-vidyanusa-mean-front-end.git)
+
 ## Bahan Referensi Belajar lainnya yang digunakan dalam Vidyanusa
 1. https://expressjs.com/en/guide/routing.html
 2. https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment
