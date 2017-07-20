@@ -24,6 +24,7 @@ Pemasangan selanjutnya adalah Angular JS. Hanya menyimpan kode dibawah ini di da
 9. [MEAN Frontend] Mengubah dokumen via html pug: Lagi proses pembuatan
 10. [MEAN Frontend] Menghapus dokumen via html pug: Lagi proses pembuatan
 11. Pemasangan Keystone JS : [Video Tutorial](https://youtu.be/XAmHNHLLLHI)
+12. Pemasangan template yang ganti tengah sama navigasi aja: [Video Tutorial](https://youtu.be/l8bXq_067C8)
 
 ## Repository lampiran untuk Front End
 [https://github.com/tmdgitb/tutorial-thesis-vidyanusa-mean-front-end.git](https://github.com/tmdgitb/tutorial-thesis-vidyanusa-mean-front-end.git)
